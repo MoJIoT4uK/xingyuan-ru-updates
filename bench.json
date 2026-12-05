@@ -1,0 +1,23 @@
+{
+  "schema_version": 2,
+  "channel": "bench",
+  "status": "preview",
+  "is_demo": true,
+  "latest": {
+    "id": "RU-2.3.0-R1.0-RC0-ONLINE-TEST",
+    "name": "Xingyuan RU 2.3.0 R1.0 — сетевой тест (не прошивка)",
+    "release_code": 10000,
+    "published_at": "2026-12-05",
+    "device": "IHU801G",
+    "base_builds": [
+      "SW0E22H0519H8DZH.03094"
+    ],
+    "min_sdk": 28,
+    "max_sdk": 28,
+    "changes": [
+      "Проверка HTTPS-доступа с Android 9",
+      "Проверка модели IHU801G и базовой сборки",
+      "Тестовый анонс: готового ZIP для установки пока нет"
+    ]
+  }
+}
